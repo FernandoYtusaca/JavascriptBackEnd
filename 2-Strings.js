@@ -17,12 +17,9 @@ Nombre del producto
 código del producto
 valor`;
 
-/*
-console.log(nombreCompleto);
-console.log(ciudadDomicilio);
-console.log(fechaDeNacimiento);
-console.log(diaDeIndependenciaPais);
-*/
-console.log(fichaTecnicaModo1);
-console.log(fichaTecnicaModo2);
-console.log(fichaTecnicaModo3);
+//console.log(nombreCompleto.toLowerCase());
+//console.log(ciudadDomicilio.toUpperCase());
+console.log(fechaNacimiento);
+console.log(fechaNacimiento.length)
+console.log(diaIndependenciaPais);
+//console.log(fichaTecnicaModo3);
